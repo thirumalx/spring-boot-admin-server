@@ -23,7 +23,7 @@ spring:
   application:
     name: spring-boot-admin-server
   profiles:
-    active: DEV
+    active: STANDALONE
   security:
     user:
       name: thirumal

@@ -114,7 +114,7 @@ public class SecurityConfig {
             .anonymous(AbstractHttpConfigurer::disable) // Disable anonymous access
             .formLogin(form -> form.permitAll()) // Enable form login
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/", "/eureka/**").permitAll() // Allow public access to specific endpoints
+                .requestMatchers("/login", "/eureka/**").permitAll() // Allow public access to specific endpoints
                 .anyRequest().authenticated() // Require authentication for all other requests
             );
 
